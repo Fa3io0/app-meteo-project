@@ -1,0 +1,13 @@
+# Dependències del projecte (NO pujar al repositori)
+node_modules/
+
+# Variables d'entorn (conté dades sensibles com la connexió a MongoDB)
+.env
+
+# Fitxers del sistema operatiu
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+npm-debug.log*

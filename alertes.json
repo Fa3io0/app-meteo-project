@@ -1,0 +1,50 @@
+[
+  {
+    "id": "1",
+    "tipus": "Vent",
+    "nivell": "Taronja",
+    "area": "Costa Brava",
+    "descripcio": "Ràfegues superiors a 90km/h",
+    "activa": true
+  },
+  {
+    "id": "1772977704663",
+    "tipus": "Pluja",
+    "nivell": "Groc",
+    "area": "barcelona",
+    "descripcio": "aa",
+    "activa": true
+  },
+  {
+    "id": "1772978387280",
+    "tipus": "Neu",
+    "nivell": "Vermell",
+    "area": "madrid",
+    "descripcio": "sa",
+    "activa": true
+  },
+  {
+    "id": "1772978609791",
+    "tipus": "Pluja",
+    "nivell": "Groc",
+    "area": "sda",
+    "descripcio": "dads",
+    "activa": true
+  },
+  {
+    "id": "1772978691041",
+    "tipus": "Onada de fred",
+    "nivell": "Verd",
+    "area": "wad",
+    "descripcio": "awda",
+    "activa": true
+  },
+  {
+    "id": "1772979281963",
+    "tipus": "Onada de fred",
+    "nivell": "Taronja",
+    "area": "dawd",
+    "descripcio": "dawd",
+    "activa": true
+  }
+]

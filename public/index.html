@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Alertes Meteorològiques</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- CAPÇALERA -->
+  <header>
+    <div class="header-brand">
+      <span class="header-icon">🌩️</span>
+      <div>
+        <div class="header-title">MeteoAlert</div>
+        <div class="header-subtitle">Sistema d'Alertes Meteorològiques</div>
+      </div>
+    </div>
+    <div class="header-status">
+      <div class="status-dot"></div>
+      SISTEMA OPERATIU
+    </div>
+  </header>
+
+  <!-- CONTINGUT PRINCIPAL -->
+  <main>
+
+    <!-- FORMULARI: CREAR / EDITAR ALERTA -->
+    <div class="section-label">Gestió d'alertes</div>
+
+    <div class="form-panel">
+      <div class="form-title" id="form-title">➕ Nova Alerta Meteorològica</div>
+
+      <!-- Input ocult que emmagatzema l'ID de l'alerta en edició -->
+      <input type="hidden" id="alerta-id" />
+
+      <div class="form-grid">
+
+        <!-- Tipus d'alerta -->
+        <div class="form-group">
+          <label for="tipus">Tipus d'alerta</label>
+          <select id="tipus">
+            <option value="">— Selecciona —</option>
+            <option value="Vent">🌬️ Vent</option>
+            <option value="Pluja">🌧️ Pluja</option>
+            <option value="Neu">❄️ Neu</option>
+            <option value="Tempesta">⛈️ Tempesta</option>
+            <option value="Onada de calor">🌡️ Onada de calor</option>
+            <option value="Onada de fred">🧊 Onada de fred</option>
+            <option value="Boira">🌫️ Boira</option>
+            <option value="Granís">🌨️ Granís</option>
+          </select>
+        </div>
+
+        <!-- Nivell d'alerta -->
+        <div class="form-group">
+          <label for="nivell">Nivell d'alerta</label>
+          <select id="nivell">
+            <option value="">— Selecciona —</option>
+            <option value="Verd">🟢 Verd (Baix)</option>
+            <option value="Groc">🟡 Groc (Moderat)</option>
+            <option value="Taronja">🟠 Taronja (Alt)</option>
+            <option value="Vermell">🔴 Vermell (Extrem)</option>
+          </select>
+        </div>
+
+        <!-- Àrea geogràfica -->
+        <div class="form-group">
+          <label for="area">Àrea geogràfica</label>
+          <input type="text" id="area" placeholder="ex: Costa Brava, Pirineus..." />
+        </div>
+
+        <!-- Estat activa/inactiva -->
+        <div class="form-group">
+          <label for="activa">Estat</label>
+          <select id="activa">
+            <option value="true">🟢 Activa</option>
+            <option value="false">⚫ Inactiva</option>
+          </select>
+        </div>
+
+        <!-- Descripció -->
+        <div class="form-group full-width">
+          <label for="descripcio">Descripció</label>
+          <textarea id="descripcio" placeholder="Descriu la situació meteorològica..."></textarea>
+        </div>
+
+      </div>
+
+      <!-- Botons d'acció del formulari -->
+      <div class="form-actions">
+        <button class="btn btn-cancel" id="btn-cancel" style="display:none;" onclick="cancelarEdicio()">
+          ✕ Cancel·lar
+        </button>
+        <button class="btn btn-primary" onclick="guardarAlerta()">
+          💾 Guardar Alerta
+        </button>
+      </div>
+    </div>
+
+    <!-- LLISTAT D'ALERTES -->
+    <div class="list-header">
+      <div class="section-label" style="margin-bottom:0;">Alertes actives</div>
+      <div class="alert-count">Total: <span id="total-count">0</span></div>
+    </div>
+
+    <div id="llista-alertes">
+    </div>
+
+  </main>
+  <div id="toast"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
